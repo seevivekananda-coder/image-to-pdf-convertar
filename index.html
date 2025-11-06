@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ইমেজ থেকে PDF Maker</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/cropperjs/1.5.13/cropper.min.css" />
+</head>
+<body>
+  <header>
+    <h1>Image to PDF maker</h1>
+  </header>
+
+  <main>
+    <input type="file" id="imageInput" accept="image/*" capture="environment" multiple />
+    <div id="imagePreview"></div>
+    <div class="tool-row">
+      <button onclick="scanImage()">Scan</button>
+      <button onclick="cropImage()">Crop</button>
+      <button onclick="rotateImage()">Rotate</button>
+      <button onclick="doodleImage()">Doodle</button>
+      <button onclick="addSignature()">Signature</button>
+      <button onclick="compressImage()">Compress</button>
+      <button onclick="lockPDF()">Lock PDF</button>
+      <button onclick="unlockPDF()">Unlock PDF</button>
+      <button onclick="addAdText()">Ad Text</button>
+    </div>
+
+    <button onclick="createPDF()">Create PDF and watch Interstitial Ad</button>
+    <button id="shareBtn" style="display:none;">শেয়ার করুন</button>
+    <div id="pdfPreview"></div>
+  </main>
+
+  <footer>
+    <!-- AdMob Banner Ad (ID fixed as you gave) -->
+    <div id="adMobBanner" style="margin-top: 20px;">
+      <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"></script>
+      <ins class="adsbygoogle"
+          style="display:block"
+          data-ad-client="ca-app-pub-4771641224386967"
+          data-ad-slot="9123841854"
+          data-ad-format="auto"
+          data-full-width-responsive="true"></ins>
+      <script>
+        (adsbygoogle = window.adsbygoogle || []).push({});
+      </script>
+    </div>
+    <p>100% ফ্রি এবং সহজ ব্যবহার!</p>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/signature_pad@4.0.0/dist/signature_pad.umd.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/compressorjs/1.0.7/compressor.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/cropperjs/1.5.13/cropper.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,87 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #f3f7fa;
+  margin: 0;
+  padding: 0;
+}
+header {
+  background: #00b4d8;
+  color: #fff;
+  padding: 18px;
+  text-align: center;
+}
+main {
+  max-width: 430px;
+  margin: auto;
+  padding: 16px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0px 3px 12px rgba(0,0,0,0.09);
+  margin-top: 22px;
+}
+input[type=file] {
+  width: 100%;
+  margin-bottom: 10px;
+}
+.tool-row {
+  display: flex;
+  flex-direction: column; /* সব বাটন একেকটা লাইনে থাকবে */
+  gap: 12px;
+  margin-bottom: 22px;
+}
+button {
+  width: 100%;
+  padding: 15px 0;
+  border: none;
+  background: #02b1c8;
+  color: #fff;
+  border-radius: 8px;
+  font-size: 19px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 3px;
+  margin-bottom: 3px;
+  transition: background 0.18s;
+  box-shadow: 0px 2px 8px rgba(0,0,0,0.05);
+  letter-spacing: 0.3px;
+}
+button:hover,
+button:active {
+  background: #038992;
+}
+#imagePreview img {
+  width: 74px;
+  margin: 3px;
+  border-radius: 6px;
+  border: 2px solid #dbf6ff;
+}
+#pdfPreview {
+  margin-top: 12px;
+  min-height: 50px;
+}
+footer {
+  background: #d9faff;
+  padding: 14px 0;
+  text-align: center;
+  margin-top: 38px;
+  border-top: 1px solid #90e0ef;
+}
+@media (max-width: 480px) {
+  main {
+    box-shadow: none;
+    border-radius: 0;
+    margin-top: 0;
+    max-width: 99vw;
+    padding: 6vw 1vw 7vw 1vw;
+  }
+  .tool-row {
+    gap: 10px;
+    margin-bottom: 18px;
+  }
+  button {
+    font-size: 18px;
+    padding: 13px 0;
+    margin-top: 2px;
+    margin-bottom: 2px;
+  }
+}
